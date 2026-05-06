@@ -1,91 +1,50 @@
-# OCrop : Empowering Small-Scale Farmers
+# 🌾 OCrop AI - 智慧農業決策大腦
 
-![License](https://img.shields.io/badge/license-MIT-green)
-![React](https://img.shields.io/badge/React-18.x-blue)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.x-cyan)
-![Event](https://img.shields.io/badge/NCU_Invent_2026-Invent_for_the_Planet-amber)
+> **🏆 2026 精誠資訊 AI Ready Data 圖數據創意競賽 —— 初賽提案展示專案**
 
-> **Official Prototype for NCU Invent 2026 (INVENT FOR THE PLANET)**
-> Bridging the gap between small-scale farmers and conscious consumers through Accessible AI, Shared IoT, and Transparent Commerce.
-
----
-**Invent for the Planet** (IFTP) is a global educational initiative that brings together
-engineering students from universities around the world to address real, pressing
-challenges facing society. Through an intensive **48-hour experience**, the program
-promotes problem-driven innovation, intercultural collaboration, and the practical
-application of engineering knowledge.
-
-## Addressing Need Statement 3: Access, Equity, and Smallholder Inclusion
-
-**The Challenge:** Small-scale farmers face limited access to technology, data, markets, and financial services, restricting their ability to participate equitably in modern food systems. 
-
-**The Question:** *How might food systems be designed to increase access, inclusion, and economic resilience for smallholder farmers and vulnerable communities without increasing complexity or dependency?*
-
-**Our Answer (OCrop):**
-OCrop (OrganicCrop or OC) answers this directly by redesigning the ecosystem around the most vulnerable phase of a farmer's journey.
-* **Zero Complexity:** We replace intimidating dashboards with a natural **Voice AI Gateway**, allowing elderly farmers to log data by simply speaking.
-* **Access without Dependency:** Instead of forcing individual farmers into debt for expensive IoT sensors, our **Community Deals** enable village-wide equipment sharing and group rentals.
-* **Economic Resilience:** Our **Transparent Marketplace** connects farmers directly to consumers, eliminating middleman markups and funding their difficult transition period through gamified consumer support.
+OCrop AI 是一個專為「農作物種植者」打造的 **B2B AI 決策支援平台 (AI SaaS)**。
+我們將傳統分散的氣象觀測、農產品交易行情與防檢署病蟲害手冊，透過精誠資訊的 **Gemini Data EAP (Enterprise AI Platform)** 進行深度整合。利用 Hybrid RAG (VectorRAG + GraphRAG) 技術，將冰冷的數據轉化為具備「預測能力」與「個人化記憶」的專屬農業特助，協助農夫大幅降低農損、避開價格崩盤風險。
 
 ---
 
-## Core Features & Solution Mapping
+## 🎯 核心痛點與解決方案
 
-### For Farmers (Solving Access & Complexity)
-* **Voice AI Gateway:** Zero-typing data entry. Farmers log fertilizer use, pest issues, and harvest dates simply by talking to our AI Agronomist in their native language.
-* **Actionable Dashboard:** Real-time IoT integration (Soil Moisture, NPK levels) translated into simple, immediate AI insights (e.g., "Heavy rain tomorrow, harvest cabbage today").
-* **Community Equipment Hub:** A shared-economy model. Farmers can group-buy or share expensive drone and sensor subscriptions, drastically lowering the financial barrier.
+台灣農業長期面臨「看天吃飯」與「產銷失衡」的困境，OCrop AI 致力於解決以下三大痛點：
 
-### For Buyers (Solving Market Access & Resilience)
-* **Transparent Marketplace:** Dynamic pricing UI showing the exact cost difference between "Direct to Farm" (Fair Trade) and "Nearby Store" (Retail Markup).
-* **Emergency Surplus Alerts:** Real-time SOS tags for farmers who need immediate harvest support due to overproduction or labor shortages.
-* **Organic Token Wallet (Learn & Earn):** Gamified education. Users earn tokens by reading Farmer Stories and learning about soil health, which can be redeemed for marketplace discounts.
-* **Traceability Modal:** 100% transparent records covering producers, cultivation records, certifiers, and lab reports.
+1. **資訊破碎化與決策延遲：** 農民需跨越多個平台查詢天氣與市場行情。本系統提供 **一站式戰情儀表板**，整合跨域數據。
+2. **缺乏產銷風險預警：** 菜金菜土頻傳（如高麗菜崩盤）。我們利用 **GraphRAG 關聯推理**，從當前苗種銷量推算未來 65 天後的市場供需，主動發出高風險警告並給予替代種植建議。
+3. **病蟲害誤判率高：** 傳統依賴經驗傳承。系統內建 **VectorRAG 影像輔助辨識**，串接防檢署圖鑑，提供精準的無毒/合規用藥建議。
 
 ---
 
-## Tech Stack
+## 💡 系統核心功能 (Demo Features)
 
-* **Frontend Framework:** React (Vite)
-* **Styling:** Tailwind CSS (Utility-first styling for rapid, responsive design)
-* **Animations:** Framer Motion (Smooth, immersive UI/UX transitions)
-* **Data Visualization:** Recharts (Dynamic market and sensor charts)
-* **Icons:** Lucide-React
-* **Routing:** React Router
+本 Repository 為初賽階段之 **前端 UI/UX 互動原型 (Mockup)**，重點展示使用者將如何與未來的 AI Agent 進行互動：
+
+* **📊 Risk Dashboard (風險決策儀表板)：**
+  整合即時 IoT 田間感測數據（溫濕度、氮肥）、農產品批發市場比價走勢，並模擬突發的極端氣候/市場崩盤警告。
+* **🤖 AI Chat Agent (智慧語音助理)：**
+  結合自然語言對話與影像辨識。使用者可透過語音詢問種植建議，或上傳異常葉片照片，AI 將模擬 Hybrid RAG 的檢索過程並給出專業處置。
+* **🧠 Personalized Memory (專屬作物記憶)：**
+  系統會記錄使用者的農場位置、主要作物與歷史病患紀錄，使 AI 的回答隨時間推進越來越精準且個人化。
 
 ---
 
-## Getting Started
+## 🛠️ 技術架構 (System Architecture)
 
-To run this prototype locally, follow these steps:
+* **前端介面 (Frontend):** `React`, `Vite`, `Tailwind CSS`, `Framer Motion` (動畫互動), `Recharts` (數據圖表), `Lucide React` (Icon 系統)。
+* **後端與 AI 引擎 (Backend & AI Engine - 決賽階段實作):** 
+  * 預計全面部署於 **Systex Gemini Data EAP**。
+  * **VectorRAG：** 處理非結構化之《有機農業病蟲害防治手冊》PDF。
+  * **GraphRAG：** 處理結構化之「氣象署 API」、「農產品交易行情 CSV」與「模擬 IoT 數據」。
 
-1. Clone the repository:
+---
+
+## 🚀 如何在本地端運行 (Local Setup)
+
+請依照以下步驟在本地啟動開發伺服器，檢視前端展示原型：
+
+1. **複製專案 (Clone the repository)**
    ```bash
-   git clone [https://github.com/your-username/OrganicCrop.git](https://github.com/your-username/OrganicCrop.git)
-
-2. Navigate into the project directory:
-   ```bash
-   cd OrganicCrop
-   
-4. Install dependencies:'
-   ```bash
-   npm install
-  
-5. Start the development server:
-   ```bash
-   npm run dev
-
-6. Open your browser and visit http://localhost:5173
-
-## Prototype Showcase
-
-<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/897556d8-bc72-4e22-a7c0-130f631143c1" />
-<img width="1902" height="1028" alt="image" src="https://github.com/user-attachments/assets/b0b425b6-b7ba-496f-a5f1-fa6e27ea93fd" />
-<img width="1902" height="1027" alt="image" src="https://github.com/user-attachments/assets/04f7d745-28a5-4bb4-8eca-5a819247fff7" />
-<img width="1898" height="1028" alt="image" src="https://github.com/user-attachments/assets/73273b79-51cc-403c-a335-818bbc033d29" />
-<img width="1919" height="1029" alt="image" src="https://github.com/user-attachments/assets/e4c53cdf-e773-4619-8f22-f3a540b3889e" />
-<img width="1897" height="1029" alt="image" src="https://github.com/user-attachments/assets/81529604-0316-448e-b635-fc1062837954" />
-<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/43057381-bca5-43ae-82b3-e1c11ca8a8f9" />
-<img width="1905" height="1031" alt="image" src="https://github.com/user-attachments/assets/0af47758-bc6d-47d1-a1be-61e52f9d05b5" />
-<img width="1902" height="1029" alt="image" src="https://github.com/user-attachments/assets/0b86bc80-7184-4878-ab97-f484f15b43cc" />
-
+   git clone [https://github.com/你的帳號/ocrop-ai-agent.git](https://github.com/你的帳號/ocrop-ai-agent.git)
+   cd ocrop-ai-agent
